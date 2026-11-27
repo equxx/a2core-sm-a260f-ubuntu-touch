@@ -1,0 +1,1 @@
+# a2core-sm-a260f-ubuntu-touch
